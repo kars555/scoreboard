@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+}
+
+#container {
+  margin: auto;
+  text-align: center;
+  border: 2px solid black;
+  width: 575px;
+  height: 385px;
+  background-color: #1b244a;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+h3 {
+  font-family: Verdana;
+  font-size: 36px;
+  color: #eeeeee;
+}
+
+.scoreboard {
+  width: 155px;
+  height: 120px;
+  background-size: cover;
+  background-color: #080001;
+  border-radius: 5px;
+
+  text-align: center;
+  font-family: "Cursed Timer ULiL";
+  color: #f94f6d;
+  font-size: 117px;
+  line-height: 120px;
+}
+
+.score-button {
+  width: 155px;
+  height: 45px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+button {
+  border: 3px solid white;
+  background-color: transparent;
+  color: white;
+  width: 45px;
+  height: 45px;
+  font-size: 30px;
+  line-height: 25.77px;
+}
